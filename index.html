@@ -101,5 +101,14 @@ section+section{border-top:1px solid #8886;margin-top:3rem;padding-top:1rem}
 <h2>Değişiklikler</h2>
 <p>Bu politika değişirse yeni hali bu sayfada yeni tarihiyle yayınlanır.</p>
 </section>
+<script>
+// Turkish browsers get the Turkish text first. Without JavaScript, English comes first.
+if (!location.hash && /^tr\b/i.test(navigator.language || '')) {
+  var tr = document.getElementById('tr');
+  tr.parentNode.insertBefore(tr, document.getElementById('en'));
+  document.documentElement.lang = 'tr';
+  document.title = 'WifiScope Gizlilik Politikası / Privacy Policy';
+}
+</script>
 </body>
 </html>
