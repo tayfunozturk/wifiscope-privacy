@@ -16,17 +16,18 @@ section+section{border-top:1px solid #8886;margin-top:3rem;padding-top:1rem}
 
 <section id="en" lang="en">
 <h1>WifiScope Privacy Policy</h1>
-<p>Effective: 26 December 2026. This policy covers the Android app WifiScope (com.tayfunozturk.wifiscope), developed by Tayfun Öztürk. Questions and requests: <a href="mailto:tayfunozturk93@gmail.com">tayfunozturk93@gmail.com</a>.</p>
+<p>Effective: 28 December 2026. This policy covers the Android app WifiScope (com.tayfunozturk.wifiscope), developed by Tayfun Öztürk. Questions and requests: <a href="mailto:tayfunozturk93@gmail.com">tayfunozturk93@gmail.com</a>.</p>
 <p>Your measurements stay on your phone. The app has no account and no ads, and we run no server that receives your data. Crash reports go to Google's Firebase Crashlytics so that we can fix errors.</p>
 
 <h2>Data that stays on your phone</h2>
 <ul>
 <li>The maps you save for one or more homes: room names, signal measurements, and a floor plan picture if you add one.</li>
-<li>Results of checkups and speed tests, the plan speed you enter, and the results of outage watches.</li>
-<li>Your settings, such as the language, the live widgets, and whether the speed bubble is on and where it sits on the screen.</li>
+<li>Results of checkups and speed tests, the plan speed and contract end date you enter, and the results of outage watches.</li>
+<li>The names and places you give your modem and extenders, and which of them the phone was on when you measured a room.</li>
+<li>Your settings, such as the language, the live widgets, and whether the speed bubble is on, where it sits on the screen, and whether it shows the response time.</li>
 <li>The phone's own Wi-Fi traffic counters, which the app reads to show the current download and upload rate. They are not sent.</li>
 </ul>
-<p>To tell your home network from others, the app stores a scrambled code made from the network's name and router address, not the name or address itself. This data leaves your phone only when you share a map (as a picture or PDF), summary or report yourself. A shared map shows room names, but not the name of your Wi-Fi. Android's app backup is turned off for it.</p>
+<p>To tell your home network from others, the app stores a scrambled code made from the network's name and router address, not the name or address itself. It recognizes your modem and extenders by the same kind of code. This data leaves your phone only when you share a map (as a picture or PDF), summary or report yourself. A shared map shows room names, but not the name of your Wi-Fi. Android's app backup is turned off for it.</p>
 
 <h2>Data that is sent for crash reports</h2>
 <p>WifiScope uses Firebase Crashlytics, a service of Google. It receives:</p>
@@ -38,14 +39,17 @@ section+section{border-top:1px solid #8886;margin-top:3rem;padding-top:1rem}
 <p>We use this only to find and fix errors. We do not add network names, room names, location or measurements to these reports. Crash reports cannot be turned off in the app. Crashlytics keeps crash reports and the IDs linked to them for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Connections the app makes to measure your internet</h2>
-<p>When you start a latency test, checkup, speed test or outage watch, the app connects to your router and to public servers of Quad9, Cloudflare and Google. A checkup also looks up the addresses of well-known websites through these services. The speed test exchanges test data with Cloudflare. As with any internet connection, these services see your IP address. The app does not send them your measurements, room names or network name.</p>
+<p>When you start a latency test, checkup, speed test or outage watch, the app connects to your router and to public servers of Quad9, Cloudflare and Google. A checkup also looks up the addresses of well-known websites through these services. The speed test exchanges test data with Cloudflare. The check of a place for a camera also runs a short upload test with Cloudflare, with up to 3 MB.</p>
+<p><strong>Checking a service or site you pick:</strong> when you ask whether a service such as WhatsApp, Instagram or YouTube works, or type the address of a site, the app opens an encrypted connection to its public website and asks only for the header of the page. For comparison it does the same with a server of Cloudflare. This happens only when you ask for it, over the connection your phone is using, which can also be mobile data or a VPN. The app sends no account, cookies, ID or phone model. The app looks up the site's address the way your phone normally does. Only if that finds nothing, it asks Cloudflare over an encrypted connection. As with any visit to a site, your network or internet provider may be able to see the site's name. The app does not save which sites you checked. If you then tap to search the web, your browser opens a Google search with the name of the service or site.</p>
+<p><strong>Response time in the speed bubble (off by default):</strong> if you turn it on, the app connects to your router and to a public server of Quad9, Cloudflare or Google about every 3 seconds while the bubble is on the screen, also while you use other apps. No data is sent over these connections. They stop when you turn it off, or when the screen is off or locked.</p>
+<p>As with any internet connection, all these services and sites see your IP address, and handle it under their own privacy policies. The app does not send them your measurements, room names or network name. We receive nothing from these connections, and their results stay on your phone.</p>
 
 <h2>Permissions</h2>
 <ul>
-<li><strong>Location:</strong> Android requires it to show the name of your Wi-Fi network and to look at nearby networks. The app does not record or send your location. Signal strength works without it.</li>
+<li><strong>Location:</strong> Android requires it to show the name of your Wi-Fi network, to look at nearby networks, and to tell your modem and extenders apart. The app does not record or send your location. Signal strength works without it.</li>
 <li><strong>Usage access (optional):</strong> shows how much data each app used over Wi-Fi. It is read on your phone and not sent. You turn it on in Android's settings.</li>
-<li><strong>Display over other apps (optional):</strong> shows a small bubble with the phone's current Wi-Fi download and upload speed while you use other apps. The bubble is off until you turn it on, and you allow it in Android's settings. It reads only how much data the phone moves over Wi-Fi, not which apps or websites you use or what they show. The speeds in the bubble are not stored or sent.</li>
-<li><strong>Notifications (optional):</strong> for the live widgets, the speed bubble and the outage watch.</li>
+<li><strong>Display over other apps (optional):</strong> shows a small bubble with the phone's current Wi-Fi download and upload speed while you use other apps. The bubble is off until you turn it on, and you allow it in Android's settings. If you turn on the response time, the bubble shows that too. For the speed it reads only how much data the phone moves over Wi-Fi, not which apps or websites you use or what they show. The speeds and response times are not saved or sent. A summary of the last half hour is kept only while the app is running.</li>
+<li><strong>Notifications (optional):</strong> for the live widgets, the speed bubble, the outage watch and the reminder of your contract's end.</li>
 <li><strong>Motion sensor:</strong> notices when you walk during a room measurement. The readings are not stored.</li>
 </ul>
 
@@ -61,17 +65,18 @@ section+section{border-top:1px solid #8886;margin-top:3rem;padding-top:1rem}
 
 <section id="tr" lang="tr">
 <h1>WifiScope Gizlilik Politikası</h1>
-<p>Yürürlük: 26 Aralık 2026. Bu politika Tayfun Öztürk tarafından geliştirilen WifiScope Android uygulaması (com.tayfunozturk.wifiscope) için geçerlidir. Soru ve talepler: <a href="mailto:tayfunozturk93@gmail.com">tayfunozturk93@gmail.com</a>.</p>
+<p>Yürürlük: 28 Aralık 2026. Bu politika Tayfun Öztürk tarafından geliştirilen WifiScope Android uygulaması (com.tayfunozturk.wifiscope) için geçerlidir. Soru ve talepler: <a href="mailto:tayfunozturk93@gmail.com">tayfunozturk93@gmail.com</a>.</p>
 <p>Ölçümlerin telefonunda kalır. Uygulamada hesap ve reklam yoktur, verini alan bir sunucumuz da yoktur. Hataları düzeltebilmemiz için çökme raporları Google'ın Firebase Crashlytics hizmetine gider.</p>
 
 <h2>Telefonunda kalan veriler</h2>
 <ul>
 <li>Bir ya da birden çok ev için kaydettiğin haritalar: oda adları, sinyal ölçümleri ve eklersen kat planı resmin.</li>
-<li>Kontrol ve hız testi sonuçları, yazdığın abonelik hızı ve kopma nöbetlerinin sonuçları.</li>
-<li>Dil, canlı widget'lar, hız baloncuğunun açık olup olmadığı ve ekrandaki yeri gibi ayarların.</li>
+<li>Kontrol ve hız testi sonuçları, yazdığın abonelik hızı ve taahhüt bitiş tarihi, kopma nöbetlerinin sonuçları.</li>
+<li>Modemine ve güçlendiricilerine verdiğin adlar ve yerler, bir odayı ölçerken telefonun hangisine bağlı olduğu.</li>
+<li>Dil, canlı widget'lar, hız baloncuğunun açık olup olmadığı, ekrandaki yeri ve yanıt süresini gösterip göstermediği gibi ayarların.</li>
 <li>Uygulamanın anlık indirme ve yükleme hızını göstermek için okuduğu, telefonun kendi Wi-Fi trafik sayaçları. Bunlar gönderilmez.</li>
 </ul>
-<p>Uygulama ev ağını diğerlerinden ayırmak için ağın adını ya da modemin adresini değil, bunlardan üretilen karıştırılmış bir kodu saklar. Bu veriler ancak sen bir harita (resim ya da PDF), özet ya da rapor paylaşırsan telefonundan çıkar. Paylaşılan haritada oda adları görünür, Wi-Fi'nin adı görünmez. Android'in uygulama yedeklemesi bu veriler için kapalıdır.</p>
+<p>Uygulama ev ağını diğerlerinden ayırmak için ağın adını ya da modemin adresini değil, bunlardan üretilen karıştırılmış bir kodu saklar. Modemini ve güçlendiricilerini de aynı türden bir kodla tanır. Bu veriler ancak sen bir harita (resim ya da PDF), özet ya da rapor paylaşırsan telefonundan çıkar. Paylaşılan haritada oda adları görünür, Wi-Fi'nin adı görünmez. Android'in uygulama yedeklemesi bu veriler için kapalıdır.</p>
 
 <h2>Çökme raporları için gönderilen veriler</h2>
 <p>WifiScope, Google'ın Firebase Crashlytics hizmetini kullanır. Bu hizmete şunlar gider:</p>
@@ -83,14 +88,17 @@ section+section{border-top:1px solid #8886;margin-top:3rem;padding-top:1rem}
 <p>Bunları yalnızca hataları bulup düzeltmek için kullanırız. Raporlara ağ adı, oda adı, konum ya da ölçüm eklemeyiz. Çökme raporları uygulamadan kapatılamaz. Crashlytics, çökme raporlarını ve onlara bağlı kimlikleri 90 gün saklar. Bkz. <a href="https://firebase.google.com/support/privacy">Firebase'de gizlilik ve güvenlik</a>.</p>
 
 <h2>İnternetini ölçmek için kurulan bağlantılar</h2>
-<p>Gecikme testi, kontrol, hız testi ya da kopma nöbeti başlattığında uygulama modemine ve Quad9, Cloudflare ve Google'ın herkese açık sunucularına bağlanır. Kontrol sırasında bu hizmetlerden bilinen web sitelerinin adresleri de sorulur. Hız testi Cloudflare ile deneme verisi alıp verir. Her internet bağlantısında olduğu gibi bu hizmetler IP adresini görür. Uygulama onlara ölçümlerini, oda adlarını ya da ağının adını göndermez.</p>
+<p>Gecikme testi, kontrol, hız testi ya da kopma nöbeti başlattığında uygulama modemine ve Quad9, Cloudflare ve Google'ın herkese açık sunucularına bağlanır. Kontrol sırasında bu hizmetlerden bilinen web sitelerinin adresleri de sorulur. Hız testi Cloudflare ile deneme verisi alıp verir. Kamera için yer kontrolü de Cloudflare ile en çok 3 MB'lık kısa bir yükleme testi yapar.</p>
+<p><strong>Seçtiğin hizmeti ya da siteyi kontrol etme:</strong> WhatsApp, Instagram ya da YouTube gibi bir hizmetin çalışıp çalışmadığını sorduğunda ya da bir sitenin adresini yazdığında uygulama onun herkese açık sitesine şifreli bir bağlantı açar ve yalnızca sayfanın başlık bilgisini ister. Karşılaştırmak için aynısını Cloudflare'in bir sunucusuyla da yapar. Bu yalnızca sen isteyince, telefonunun o an kullandığı bağlantıyla olur. Bu bağlantı mobil veri ya da VPN de olabilir. Uygulama hesap, çerez, kimlik ya da telefon modeli göndermez. Uygulama sitenin adresini telefonunun her zamanki yoluyla bulur. Yalnızca bu yolla bulunamazsa Cloudflare'e şifreli bir bağlantıyla sorar. Bir siteye her girişte olduğu gibi ağın ya da internet sağlayıcın sitenin adını görebilir. Uygulama hangi siteleri kontrol ettiğini kaydetmez. Ardından internette aramaya dokunursan tarayıcında hizmetin ya da sitenin adıyla bir Google araması açılır.</p>
+<p><strong>Hız baloncuğunda yanıt süresi (başta kapalı):</strong> Açarsan uygulama, baloncuk ekrandayken yaklaşık 3 saniyede bir modemine ve Quad9, Cloudflare ya da Google'ın herkese açık bir sunucusuna bağlanır, sen başka uygulamaları kullanırken de. Bu bağlantılardan veri gönderilmez. Kapatınca, ekran kapanınca ya da kilitlenince durur.</p>
+<p>Her internet bağlantısında olduğu gibi bütün bu hizmetler ve siteler IP adresini görür ve onu kendi gizlilik politikalarına göre işler. Uygulama onlara ölçümlerini, oda adlarını ya da ağının adını göndermez. Bu bağlantılardan bize hiçbir şey gelmez, sonuçları telefonunda kalır.</p>
 
 <h2>İzinler</h2>
 <ul>
-<li><strong>Konum:</strong> Android, Wi-Fi ağının adını göstermek ve çevredeki ağlara bakmak için bunu ister. Uygulama konumunu kaydetmez ve göndermez. Sinyal gücü bu izin olmadan da çalışır.</li>
+<li><strong>Konum:</strong> Android, Wi-Fi ağının adını göstermek, çevredeki ağlara bakmak ve modeminle güçlendiricilerini ayırt etmek için bunu ister. Uygulama konumunu kaydetmez ve göndermez. Sinyal gücü bu izin olmadan da çalışır.</li>
 <li><strong>Kullanım erişimi (isteğe bağlı):</strong> Hangi uygulamanın Wi-Fi'de ne kadar veri kullandığını gösterir. Telefonunda okunur, gönderilmez. Android ayarlarından sen açarsın.</li>
-<li><strong>Diğer uygulamaların üzerinde gösterme (isteğe bağlı):</strong> Başka uygulamaları kullanırken telefonun o anki Wi-Fi indirme ve yükleme hızını küçük bir baloncukta gösterir. Baloncuk sen açana kadar kapalıdır, izni Android ayarlarından sen verirsin. Yalnızca telefonun Wi-Fi üzerinden ne kadar veri aktardığını okur. Hangi uygulamaları ya da siteleri kullandığını ve onların ne gösterdiğini okumaz. Baloncuktaki hızlar saklanmaz ve gönderilmez.</li>
-<li><strong>Bildirimler (isteğe bağlı):</strong> Canlı widget'lar, hız baloncuğu ve kopma nöbeti için.</li>
+<li><strong>Diğer uygulamaların üzerinde gösterme (isteğe bağlı):</strong> Başka uygulamaları kullanırken telefonun o anki Wi-Fi indirme ve yükleme hızını küçük bir baloncukta gösterir. Baloncuk sen açana kadar kapalıdır, izni Android ayarlarından sen verirsin. Yanıt süresini açarsan baloncuk onu da gösterir. Hız için yalnızca telefonun Wi-Fi üzerinden ne kadar veri aktardığını okur. Hangi uygulamaları ya da siteleri kullandığını ve onların ne gösterdiğini okumaz. Hızlar ve yanıt süreleri kaydedilmez ve gönderilmez. Son yarım saatin özeti yalnızca uygulama çalışırken tutulur.</li>
+<li><strong>Bildirimler (isteğe bağlı):</strong> Canlı widget'lar, hız baloncuğu, kopma nöbeti ve taahhüt bitişi hatırlatması için.</li>
 <li><strong>Hareket sensörü:</strong> Oda ölçülürken yürüdüğünü fark etmek için. Değerler saklanmaz.</li>
 </ul>
 
