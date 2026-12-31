@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WifiScope Support (iPhone) / WifiScope Destek (iPhone)</title>
+<style>
+:root{color-scheme:light dark}
+body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+h1{font-size:1.7rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}
+section+section{border-top:1px solid #8886;margin-top:3rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<p><a href="#en">English</a> · <a href="#tr">Türkçe</a></p>
+
+<section id="en" lang="en">
+<h1>WifiScope Support (iPhone)</h1>
+<p>Write to <a href="mailto:tayfunozturk93@gmail.com">tayfunozturk93@gmail.com</a>. Say which iPhone and iOS version you use, and what you did before the problem appeared.</p>
+<h2>Why does the app show response time instead of signal strength?</h2>
+<p>iOS does not give apps the signal strength. The app measures how quickly the internet answers where you stand. A shortcut can add the signal strength; the app explains how to set it up.</p>
+<h2>The router cannot be measured</h2>
+<p>Open Settings, Privacy &amp; Security, Local Network, and turn on WifiScope. Some routers do not answer this kind of question at all.</p>
+<h2>How do I add a widget?</h2>
+<p>Touch and hold an empty place on the Home Screen, tap Edit or +, then add a widget and search for WifiScope.</p>
+<h2>How do I delete my data?</h2>
+<p>Deleting the app deletes its data from the phone. See the <a href="../">privacy policy</a>.</p>
+</section>
+
+<section id="tr" lang="tr">
+<h1>WifiScope Destek (iPhone)</h1>
+<p><a href="mailto:tayfunozturk93@gmail.com">tayfunozturk93@gmail.com</a> adresine yaz. Hangi iPhone'u ve iOS sürümünü kullandığını, sorun çıkmadan önce ne yaptığını belirt.</p>
+<h2>Uygulama neden sinyal gücü yerine yanıt süresi gösteriyor?</h2>
+<p>iOS sinyal gücünü uygulamalara vermez. Uygulama, durduğun yerde internetin ne kadar çabuk yanıt verdiğini ölçer. Bir kestirmeyle sinyal gücü de eklenebilir, nasıl kurulacağı uygulamada anlatılır.</p>
+<h2>Modem ölçülemiyor</h2>
+<p>Ayarlar, Gizlilik ve Güvenlik, Yerel Ağ bölümünde WifiScope'u aç. Bazı modemler bu tür sorulara hiç yanıt vermez.</p>
+<h2>Widget'ı nasıl eklerim?</h2>
+<p>Ana ekranda boş bir yere basılı tut, Düzenle'ye ya da + işaretine dokun, araç takımı eklemeyi seç ve WifiScope'u ara.</p>
+<h2>Verilerimi nasıl silerim?</h2>
+<p>Uygulamayı silmek verilerini telefondan kaldırır. Ayrıntılar <a href="../">gizlilik politikasında</a>.</p>
+</section>
+<script>
+// Turkish browsers get the Turkish text first. Without JavaScript, English comes first.
+if (!location.hash && /^tr\b/i.test(navigator.language || '')) {
+  var tr = document.getElementById('tr');
+  tr.parentNode.insertBefore(tr, document.getElementById('en'));
+  document.documentElement.lang = 'tr';
+  document.title = 'WifiScope Destek (iPhone) / WifiScope Support (iPhone)';
+}
+</script>
+</body>
+</html>
